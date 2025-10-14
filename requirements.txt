@@ -1,0 +1,11 @@
+fastapi
+flask
+uvicorn[standard]
+python-multipart
+aiofiles
+retinaface-pytorch
+numpy
+Pillow
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
